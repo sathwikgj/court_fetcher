@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Result</title>
+</head>
+<body>
+  <h1>Case Details</h1>
+  <p><strong>Parties:</strong> {{ data.parties }}</p>
+  <p><strong>Dates:</strong></p>
+  <ul>
+    {% for d in data.dates %}<li>{{ d }}</li>{% endfor %}
+  </ul>
+  <p>
+    <a href="{{ url_for('download') }}?url={{ data.pdf_url }}">
+      Download Latest PDF
+    </a>
+  </p>
+  <p><a href="{{ url_for('index') }}">New Search</a></p>
+</body>
+</html>
